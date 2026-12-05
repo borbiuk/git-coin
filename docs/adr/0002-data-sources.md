@@ -171,6 +171,8 @@ Update 2026-10-31: the owner changed the list to 27 coins (ADR 0007 D8). Not eve
 
 Update 2026-11-16: the owner added AAVE, HYPE, MORPHO, TAO and ONDO, so the list has 32 enabled coins. On 2026-11-16 all five have a USD market on Kraken, Coinbase and Bitstamp and a 1-minute reference rate on Coin Metrics. Coin Metrics names TAO `tao_bittensor`.
 
+Update 2026-12-05: the owner added ZAMA, ZEC, XMR and FIL, so the list has 36 enabled coins. On 2026-12-05 all four have a 1-minute reference rate on Coin Metrics (`zama`, `zec`, `xmr`, `fil`) and a USD market on Kraken (`ZAMAUSD`, `ZECUSD`, `XMRUSD`, `FILUSD`). Coinbase has ZAMA-USD, ZEC-USD and FIL-USD, but no XMR market. Bitstamp has only `zecusd` (first candle 2026-03-19). It has no market for ZAMA, XMR and FIL, so they have no Bitstamp id and Kraken gives their candles. All four have a USD market, so none needs an OKX id.
+
 ### Backfill sources (for the manual gap fill in ADR 0005)
 
 - Kraken `OHLC`: "Returns up to 720 of the most recent entries. Older data cannot be retrieved, regardless of `since`." With 15-minute candles that is 7.5 days. [A]

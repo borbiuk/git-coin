@@ -152,11 +152,15 @@ test('main asks only the coins that have no Bitstamp market', async () => {
 		'EGLDUSD',
 		'MINAUSD',
 		'CAKEUSD',
+		'ZAMAUSD',
+		'XMRUSD',
+		'FILUSD',
 	]) {
 		assert.ok(text.includes(market), market);
 	}
 	assert.ok(!text.includes('XBTUSD'));
-	assert.match(text, /^9 markets/);
+	assert.ok(!text.includes('ZECUSD'));
+	assert.match(text, /^12 markets/);
 });
 
 test('main refuses a missing data root and a too short pause', async () => {

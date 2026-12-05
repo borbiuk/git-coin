@@ -692,6 +692,87 @@
 			}
 		},
 		{
+			"id": "ZAMA",
+			"name": "Zama",
+			"enabled": true,
+			"added": "2026-12-05",
+			"sources": {
+				"kraken_pair": "ZAMAUSD",
+				"coinbase_product": "ZAMA-USD",
+				"coinmetrics_asset": "zama",
+				"coingecko_id": "zama"
+			},
+			"profile": {
+				"launched": 2026,
+				"asset_type": "token",
+				"category": "defi",
+				"platform": "ethereum"
+			},
+			"note": "ERC-20 contract 0xA12CC123ba206d4031D1c7f6223D1C2Ec249f4f3. No Bitstamp market. No max_supply: staking rewards are minted, so there is no hard cap. category is defi as the closest value (the list has no privacy or infrastructure value). The token started trading on 2026-02-02."
+		},
+		{
+			"id": "ZEC",
+			"name": "Zcash",
+			"enabled": true,
+			"added": "2026-12-05",
+			"sources": {
+				"kraken_pair": "ZECUSD",
+				"coinbase_product": "ZEC-USD",
+				"bitstamp_market": "zecusd",
+				"coinmetrics_asset": "zec",
+				"coingecko_id": "zcash"
+			},
+			"profile": {
+				"launched": 2016,
+				"asset_type": "native",
+				"category": "payments",
+				"consensus": "pow",
+				"smart_contracts": false,
+				"max_supply": 21000000
+			},
+			"note": "category is payments as the closest value (the list has no privacy value)."
+		},
+		{
+			"id": "XMR",
+			"name": "Monero",
+			"enabled": true,
+			"added": "2026-12-05",
+			"sources": {
+				"kraken_pair": "XMRUSD",
+				"coinmetrics_asset": "xmr",
+				"coingecko_id": "monero"
+			},
+			"profile": {
+				"launched": 2014,
+				"asset_type": "native",
+				"category": "payments",
+				"consensus": "pow",
+				"smart_contracts": false
+			},
+			"note": "No Coinbase or Bitstamp market. No max_supply: tail emission of 0.6 XMR per block keeps minting forever. category is payments as the closest value (the list has no privacy value)."
+		},
+		{
+			"id": "FIL",
+			"name": "Filecoin",
+			"enabled": true,
+			"added": "2026-12-05",
+			"sources": {
+				"kraken_pair": "FILUSD",
+				"coinbase_product": "FIL-USD",
+				"coinmetrics_asset": "fil",
+				"coingecko_id": "filecoin"
+			},
+			"profile": {
+				"launched": 2020,
+				"asset_type": "native",
+				"category": "storage",
+				"consensus": "other",
+				"smart_contracts": true,
+				"max_supply": 2000000000
+			},
+			"note": "No Bitstamp market. consensus is other: Expected Consensus, where storage power (proof of replication and spacetime) gives the right to make blocks. smart_contracts is true since the FVM launch in March 2023. max_supply is the 2 billion cap in the Filecoin docs; the docs say it is never reached because fees and penalties burn FIL."
+		},
+		{
 			"id": "DOGE",
 			"name": "Dogecoin",
 			"enabled": false,
